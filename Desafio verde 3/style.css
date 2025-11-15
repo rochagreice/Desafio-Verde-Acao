@@ -1,0 +1,200 @@
+@charset "UTF-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: #66BB6A;
+  height: 20vh;
+  color: #ffffff;
+  /* O nav também é block por padrão, então muda o comportamento */
+}
+
+header h2 {
+  display: block;
+  display: inline;
+  display: inline-block;
+  width: 40%;
+  padding-left: 160px;
+  margin-top: 40px;
+  font-family: "sansita Swashed";
+}
+
+header nav {
+  display: block;
+  display: inline;
+  width: 40%;
+  display: inline-block;
+  text-align: end;
+}
+
+header nav a {
+  margin-left: 40px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.background {
+  height: 70vh;
+  background-image: url("./assets/background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #ffffff;
+  text-align: center;
+  padding-top: 100px;
+}
+
+.background h1 {
+  font-size: 5.1rem;
+  margin-bottom: 25px;
+  font-family: "Sansita Swashed", sans-serif;
+}
+
+.background p {
+  font-size: 1.4rem;
+  width: 50%;
+  margin-bottom: 20px;
+  margin-left: 350px;
+  font-family: roboto;
+  text-align: center;
+}
+
+.background button {
+  display: inline-block;
+  margin-top: 0px;
+  background-color: green;
+  color: #ffffff;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 100px;
+  cursor: pointer;
+} 
+.SegundaParte {
+  display: flex;
+  background-color: #f1f8e9;
+  text-align: center;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #F1F8E9;
+  height: 60vh;
+}
+
+.SegundaParte section {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.SegundaParte section h3 {
+  font-size: 3.75rem;
+  width: 60%;
+}
+
+.SegundaParte article {
+  width: 20%;
+  height: 50vh;
+  display: inline-block;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.SegundaParte article img {
+  width: 100%;
+  border-radius: 20px 20px;
+}
+
+.SegundaParte article h3 {
+  font-size: 1.3rem;
+  width: 95%;
+  margin-left: 10vh;
+  text-align: center;
+  padding: 1rem;
+  margin-left: 10px;
+}
+
+.SegundaParte article p {
+  font-size: 1rem;
+  text-align: center;
+  padding: 1rem;
+  text-align: center;
+}
+
+.boxBtnsSegundaParte {
+  width: 40%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.SegundaParte button {
+  display: inline-block;
+  margin-left: 5rem;
+  padding: 10px 20px;
+  background-color: green;
+  color: #ffffff;
+  margin-top: 5px;
+  justify-content: center;
+  text-align: center;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.Formulário {
+  width: 700px;
+  margin: 70px auto;
+  padding: 100px;
+  margin-top: 0%;
+  font-style: bold;
+  background-color: #E8F5E9;
+}
+
+h4 {
+  width: 625px;
+  padding: 10px;
+  font-size: 30px;
+  font-weight: bold;
+  color: black;
+}
+
+.Formulário p {
+  height: 66px;
+  font-family: roboto;
+  word-spacing: 100%;
+  color: #767676;
+}
+
+div content {
+  display: inline-flex;
+  margin-top: 15px;
+  width: 100%;
+  font-weight: bold;
+}
+
+div input {
+  width: 100%;
+}
+
+button {
+  display: flex;
+  background-color: #66BB6A;
+  color: #ffffff;
+  border: none;
+  margin-top: 10%;
+  margin-right: 50px;
+  text-align: center;
+  padding: 15px 30px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.main-footer {
+  display: flex;
+  font-size: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  justify-content: center;
+  background-color: #66BB6A;
+  padding-top: 28px;
+  padding-bottom: 28px;
+}/*# sourceMappingURL=style.css.map */
